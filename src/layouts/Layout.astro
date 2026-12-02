@@ -1,0 +1,29 @@
+---
+import 'github-markdown-css/github-markdown-light.css';
+const { frontmatter } = Astro.props;
+const pageTitle = frontmatter?.title || 'デフォルトタイトル';
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <main class="markdown-body">
+      <slot />
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  main {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 980px;
+    margin: auto !important;
+    padding: 30px;
+  }
+</style>

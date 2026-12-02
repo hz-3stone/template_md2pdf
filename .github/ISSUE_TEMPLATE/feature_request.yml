@@ -1,0 +1,24 @@
+name: 機能の提案
+description: 新しい機能や、今の動きの変更を提案する
+title: "[提案] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 困っていること
+      description: 今のテンプレートで、何ができなくて困っているかを書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 提案する内容
+      description: どうなれば解決するかを書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: ほかに考えた方法
+      description: 試した回避策や、ほかの案があれば書いてください。

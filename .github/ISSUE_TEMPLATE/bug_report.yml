@@ -1,0 +1,47 @@
+name: 不具合の報告
+description: PDFが作れない、見た目が崩れる、などの問題を報告する
+title: "[不具合] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 起きたこと
+      description: 何をしたときに、何が起きたかを書いてください。エラーメッセージがあれば、そのまま貼ってください。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 本来どうなってほしいか
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: 同じことを起こすための手順を、順番に書いてください。
+      placeholder: |
+        1. `npm install` を実行
+        2. `src/pages/document.md` に表を追加
+        3. `npm run build` を実行
+    validations:
+      required: true
+  - type: input
+    id: node-version
+    attributes:
+      label: Node.jsのバージョン
+      description: "`node -v` の結果を貼ってください。"
+      placeholder: v22.23.4
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: macOS 26.1
+  - type: textarea
+    id: extra
+    attributes:
+      label: その他
+      description: スクリーンショットや、問題が起きたMarkdownなどがあれば添付してください。
